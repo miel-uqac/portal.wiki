@@ -1,8 +1,0 @@
-Différent type de portail qu'on peux faire.
-
-En fonction de l'emplacement choisi : 
-
-  dehors : 
-
-    Porte
-
