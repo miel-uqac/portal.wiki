@@ -1,8 +1,10 @@
 compte google adapté au projet : 
 portuqac.gmail.com
+
 Etu24.pRojet/MiRYul7?
 
 Pour nous aidé à la réalisation du projet différents outils s'offrent à nous : 
+
 -obs studio
 -upstream
 Certains streamer les utilise pour facilité leur gestion de live
