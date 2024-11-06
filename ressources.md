@@ -1,6 +1,6 @@
 compte google adapté au projet : 
 
-portuqac.gmail.com
+portuqac@gmail.com
 
 Etu24.pRojet/MiRYul7?
 
