@@ -17,6 +17,7 @@ Par exemple quand nous cherchons des lives de musique sur Youtube on peut voir d
 
 
 Voici des logiciels a installé afin d'avoir la capacité de pouvoir lire le flux vidéo de la Raspberry Pi en ayant mis en place Tailscale : 
+
 Sur Windows :
 
 - VLC
