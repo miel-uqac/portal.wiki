@@ -1,4 +1,4 @@
-L'objectif de ce projet est de crée un portail permettant de voir les personnes se trouvant dans les différents universités de l'UQAC.
+L'objectif de ce projet est de créer un portail permettant de voir les personnes se trouvant dans les différentes universités de l'UQAC.
 
 # Étape 1 : Préparation et récupération des outils
 
@@ -78,10 +78,9 @@ Exécutez cette commande sur la Raspberry Pi qui servira de serveur (celle qui c
 
 -Cette commande initialise le serveur de streaming vidéo.
 
+2. Configuration de la Raspberry Pi récepteur :
 
-2. Configuration de la Raspberry Pi ou du récepteur client :
-
-Exécutez cette commande sur la Raspberry Pi ou l'appareil destiné à recevoir le flux :
+Exécutez cette commande sur la Raspberry Pi récepteur :
 
 `ffplay tcp://<ip-addr-of-server>:<port> -vf "setpts=N/30" -fflags nobuffer -flags low_delay -framedrop `
 
@@ -106,7 +105,6 @@ Il est conçu pour lire des fichiers et des flux audio ou vidéo en utilisant le
 4. Support multiplateforme : Fonctionne sur Linux, macOS et Windows, ce qui le rend accessible à un large éventail d'utilisateurs.
 
 Pour plus de détails, consultez la documentation officielle : [Documentation FFmpeg - ffplay](https://ffmpeg.org/ffplay.html).
-
 
 
 3. Problèmes potentiels : 
