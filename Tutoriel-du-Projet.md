@@ -1,10 +1,10 @@
 L'objectif de ce projet est de crée un portail permettant de voir les personnes se trouvant dans les différents universités de l'UQAC.
 
-étape 1 : Récupération des outils
+# étape 1 : Récupération des outils
 
 Nous avons crée un compte Google qui se trouve dans la partie Ressources, le mot de passe sera fourni par Mr. Brun.
 
-étape 2 : Mise en marche de Tailscale
+# étape 2 : Mise en marche de Tailscale
 
 Tailscale est un VPN conçu pour rendre les connexions entre appareils simples, sécurisées et faciles à gérer. Il permet également de mettre en SSH les raspberry Pi si besoin. 
 
@@ -14,14 +14,14 @@ Lorsque la connexion est réussi vous devriez voir les noms et adresses des mach
 Pour testé la connexion au VPN, sur la Raspberry Pi effectué la commande suivante : tailscale status
 Vous devriez toujours voir les noms et adresses des machines. 
 
-étape 3 : Test de la raspberry Pi
+# étape 3 : Test de la raspberry Pi
 
 Les différentes commandes utiles pour la raspberry Pi se trouve sur ce lien : https://www.waveshare.com/wiki/RPi_Camera_(M) 
 
 Pour tester que la raspberry Pi 5 fonctionne correctement vous pouvez effectué cette commande : rpicam-jpeg -o test.jpg.
 Cette commande permet de prendre une photo. 
 
-Passons à présent au flux vidéo. 
+## Passons à présent au flux vidéo. 
 
 Nous recommandions d'utiliser les commandes de UDP pour avoir un flux vidéo fluide. 
 Sur la Raspberry Pi 5 servant de serveur rentrer la commande suivante : rpicam-vid -t 0 --inline -o udp://<ip-addr>:<port>
