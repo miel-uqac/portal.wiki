@@ -35,8 +35,14 @@ Tailscale est un VPN qui simplifie et sécurise les connexions entre appareils. 
 
 ![image](https://github.com/user-attachments/assets/37b0c6ea-2a72-40b1-927a-06d8c615cce2)
 
-Pour testé la connexion au VPN, sur la Raspberry Pi effectué la commande suivante : tailscale status
+Pour testé la connexion au VPN, sur la Raspberry Pi effectué la commande suivante : `tailscale status`
+
 Vous devriez toujours voir les noms et adresses des machines. 
+
+Ressources supplémentaires :
+
+Pour plus d'informations sur la configuration de Tailscale et Raspberry Pi, consultez ce second tutoriel : 
+https://fleetstack.io/blog/install-tailscale-raspberry-pi
 
 # Étape 3 : Test de la raspberry Pi
 
