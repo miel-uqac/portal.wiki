@@ -64,7 +64,9 @@ https://tailscale.com/learn/how-to-ssh-into-a-raspberry-pi
 
 Installez les drivers de la caméra en suivant les instructions sur cette page : https://www.waveshare.com/wiki/RPi_Camera_(M).
 
-Pour vérifier que la Raspberry Pi et la caméra fonctionnent correctement, exécutez cette commande : `sudo libcamera-hello -t 0` 
+Pour vérifier que la Raspberry Pi et la caméra fonctionnent correctement, exécutez cette commande : 
+
+`sudo libcamera-hello -t 0` 
 
 # Étape 4 : Configuration du flux vidéo
 
@@ -101,8 +103,6 @@ Il est conçu pour lire des fichiers et des flux audio ou vidéo en utilisant le
 2. Interface simple : Dispose d'une interface minimaliste qui affiche directement la vidéo ou l'audio sans barre d'outils, idéale pour des usages techniques.
 
 3. Personnalisations avancées : Permet d'ajuster les paramètres vidéo, audio et réseau avec une grande flexibilité.
-
-4. Support multiplateforme : Fonctionne sur Linux, macOS et Windows, ce qui le rend accessible à un large éventail d'utilisateurs.
 
 Pour plus de détails, consultez la documentation officielle : [Documentation FFmpeg - ffplay](https://ffmpeg.org/ffplay.html).
 
