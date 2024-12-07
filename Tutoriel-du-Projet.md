@@ -22,6 +22,7 @@ Pour tester que la raspberry Pi 5 fonctionne correctement vous pouvez effectué 
 Cette commande permet de prendre une photo. 
 
 Passons à présent au flux vidéo. 
+
 Nous recommandions d'utiliser les commandes de UDP pour avoir un flux vidéo fluide. 
 Sur la Raspberry Pi 5 servant de serveur rentrer la commande suivante : rpicam-vid -t 0 --inline -o udp://<ip-addr>:<port>
 
