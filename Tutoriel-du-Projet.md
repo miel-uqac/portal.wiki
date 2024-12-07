@@ -72,7 +72,7 @@ Pour vérifier que la Raspberry Pi et la caméra fonctionnent correctement, exé
 
 1. Configuration de la Raspberry Pi serveur :
 
-Exécutez cette commande sur la Raspberry Pi qui servira de serveur (celle qui capte le flux vidéo) :
+Exécutez cette commande sur la Raspberry Pi qui servira de serveur :
 
 `rpicam-vid -t 0 --inline --listen -o tcp://0.0.0.0:<port>`
 
