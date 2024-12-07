@@ -98,11 +98,11 @@ Il est conçu pour lire des fichiers et des flux audio ou vidéo en utilisant le
 
 * Voici quelques caractéristiques principales de ffplay :
 
-1. Lecture de flux en direct : Prend en charge les protocoles comme HTTP, RTSP, RTP et TCP pour lire des flux vidéo ou audio en temps réel.
+- Lecture de flux en direct : Prend en charge les protocoles comme HTTP, RTSP, RTP et TCP pour lire des flux vidéo ou audio en temps réel.
 
-2. Interface simple : Dispose d'une interface minimaliste qui affiche directement la vidéo ou l'audio sans barre d'outils, idéale pour des usages techniques.
+- Interface simple : Dispose d'une interface minimaliste qui affiche directement la vidéo ou l'audio sans barre d'outils, idéale pour des usages techniques.
 
-3. Personnalisations avancées : Permet d'ajuster les paramètres vidéo, audio et réseau avec une grande flexibilité.
+- Personnalisations avancées : Permet d'ajuster les paramètres vidéo, audio et réseau avec une grande flexibilité.
 
 Pour plus de détails, consultez la documentation officielle : [Documentation FFmpeg - ffplay](https://ffmpeg.org/ffplay.html).
 
