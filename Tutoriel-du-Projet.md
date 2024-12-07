@@ -11,6 +11,9 @@ Tailscale est un VPN conçu pour rendre les connexions entre appareils simples, 
 Pour l'utiliser, il suffit de l'installer sur l'appareil de votre choix (ordinateur ou téléphone). Puis se connecter avec le compte Google. 
 Lorsque la connexion est réussi vous devriez voir les noms et adresses des machines connectés au VPN. 
 
+![image](https://github.com/user-attachments/assets/37b0c6ea-2a72-40b1-927a-06d8c615cce2)
+
+
 Pour testé la connexion au VPN, sur la Raspberry Pi effectué la commande suivante : tailscale status
 Vous devriez toujours voir les noms et adresses des machines. 
 
