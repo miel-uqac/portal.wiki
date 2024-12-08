@@ -17,7 +17,6 @@ L'objectif de ce projet est de créer un portail permettant de voir les personne
 - Un compte Google est nécessaire pour se connecter à Tailscale. Les détails de ce compte peuvent être trouvés dans la section "Ressources" du Wiki et le mot de passe sera fourni par Mr. Brun.
 
 
-
 # Étape 2 : Mise en marche de Tailscale
 
 ## Qu'est-ce que Tailscale ?
@@ -61,6 +60,7 @@ Voici quelques commandes pratiques pour gérer et diagnostiquer votre réseau Ta
 
 - `tailscale status` : Affiche l'état et la liste des appareils connectés au réseau Tailscale.
 
+
 ## Ressources supplémentaires de Tailscale :
 
 Pour plus d'informations sur la configuration de Tailscale avec la Raspberry Pi, vous pouvez suivre ce second tutoriel : 
@@ -70,7 +70,6 @@ Si vous rencontrez des problèmes avec la connexion SSH vous pouvez également s
 https://tailscale.com/learn/how-to-ssh-into-a-raspberry-pi
 
 
-
 # Étape 3 : Test de la Raspberry Pi 5
 
 Installez les drivers de la caméra en suivant les instructions sur cette page : https://www.waveshare.com/wiki/RPi_Camera_(M).
@@ -78,7 +77,6 @@ Installez les drivers de la caméra en suivant les instructions sur cette page :
 Pour vérifier que la Raspberry Pi et la caméra fonctionnent correctement, exécutez cette commande : 
 
 `sudo libcamera-hello -t 0` 
-
 
 
 # Étape 4 : Configuration du flux vidéo
@@ -93,6 +91,7 @@ Exécutez cette commande sur la Raspberry Pi qui servira de serveur :
 
 -Cette commande initialise le serveur de streaming vidéo.
 
+
 2. Configuration de la Raspberry Pi récepteur :
 
 Exécutez cette commande sur la Raspberry Pi récepteur :
@@ -102,6 +101,7 @@ Exécutez cette commande sur la Raspberry Pi récepteur :
 - Remplacez `<ip-addr-of-server>` par l'adresse IP de la Raspberry Pi serveur visible depuis Tailscale. 
 
 - Utilisez le même numéro de port que celui configuré pour le serveur.
+
 
 ### Explications sur ffplay :
 
