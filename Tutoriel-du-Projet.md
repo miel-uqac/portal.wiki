@@ -26,7 +26,7 @@ Tailscale est un VPN qui simplifie et sécurise les connexions entre appareils. 
 
 - Rendez-vous sur le site officiel de Tailscale : https://tailscale.com/.
 
-- Installez Tailscale sur l'appareil de votre choix (ordinateur ou smartphone) ainsi que sur les deux Raspberry Pi 5.
+- Installez Tailscale sur l'appareil de votre choix (ordinateur ou smartphone). 
 
 - Connectez-vous à Tailscale avec le compte Google.
 
@@ -37,6 +37,13 @@ Tailscale est un VPN qui simplifie et sécurise les connexions entre appareils. 
 Pour testé la connexion au VPN, sur chaque Raspberry Pi exécutez la commande : `tailscale status`
 
 Vous devriez toujours voir les noms et adresses des machines. 
+
+Pour installer Tailscale sur une Raspberry Pi, il faut entrée les commandes suivantes : 
+
+- `curl -fsSL https://tailscale.com/install.sh | sh`
+
+- `sudo tailscale up`
+
 
 ### Autre commande utile de Tailscale :
 
