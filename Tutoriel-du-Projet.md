@@ -122,5 +122,3 @@ Pour plus de détails, consultez la documentation officielle : [Documentation FF
 
 3. Problèmes potentiels : 
 - Si le flux vidéo ne s'affiche pas immédiatement, patientez quelques secondes pour permettre au flux de se stabiliser.
-
-- Assurez-vous que les ports utilisés ne sont pas bloqués par un pare-feu.
