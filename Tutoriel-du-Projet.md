@@ -16,6 +16,8 @@ L'objectif de ce projet est de créer un portail permettant de voir les personne
 
 - Un compte Google est nécessaire pour se connecter à Tailscale. Les détails de ce compte peuvent être trouvés dans la section "Ressources" du Wiki et le mot de passe sera fourni par Mr. Brun.
 
+
+
 # Étape 2 : Mise en marche de Tailscale
 
 ## Qu'est-ce que Tailscale ?
@@ -67,6 +69,8 @@ https://fleetstack.io/blog/install-tailscale-raspberry-pi
 Si vous rencontrez des problèmes avec la connexion SSH vous pouvez également suivre ce tutoriel : 
 https://tailscale.com/learn/how-to-ssh-into-a-raspberry-pi
 
+
+
 # Étape 3 : Test de la Raspberry Pi 5
 
 Installez les drivers de la caméra en suivant les instructions sur cette page : https://www.waveshare.com/wiki/RPi_Camera_(M).
@@ -74,6 +78,8 @@ Installez les drivers de la caméra en suivant les instructions sur cette page :
 Pour vérifier que la Raspberry Pi et la caméra fonctionnent correctement, exécutez cette commande : 
 
 `sudo libcamera-hello -t 0` 
+
+
 
 # Étape 4 : Configuration du flux vidéo
 
