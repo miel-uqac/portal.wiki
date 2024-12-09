@@ -4,7 +4,7 @@ L'objectif de ce projet est de créer un portail permettant de voir les personne
 
 ## Matériel et outils requis :
 
-- 2 Raspberry Pi 5 afin de testé le flux vidéo.
+- 2 Raspberry Pi 5 afin de tester le flux vidéo.
 
 - Caméra compatible Raspberry Pi (comme le module RPi Camera).
 
@@ -12,7 +12,7 @@ L'objectif de ce projet est de créer un portail permettant de voir les personne
 
 - Un ordinateur ou un téléphone pour accéder à Tailscale.
 
-## Ressources utile :
+## Ressources utiles :
 
 - Un compte Google est nécessaire pour se connecter à Tailscale. Les détails de ce compte peuvent être trouvés dans la section "Ressources" du Wiki et le mot de passe sera fourni par Mr. Brun.
 
@@ -23,7 +23,7 @@ L'objectif de ce projet est de créer un portail permettant de voir les personne
 
 Tailscale est un VPN qui simplifie et sécurise les connexions entre appareils. Il permet également de configurer facilement des connexions SSH pour gérer les Raspberry Pi à distance.
 
-##  Installation et connexion :
+## Installation et connexion :
 
 - Rendez-vous sur le site officiel de Tailscale : https://tailscale.com/.
 
@@ -35,11 +35,11 @@ Tailscale est un VPN qui simplifie et sécurise les connexions entre appareils. 
 
 ![image](https://github.com/user-attachments/assets/37b0c6ea-2a72-40b1-927a-06d8c615cce2)
 
-Pour testé la connexion au VPN, sur chaque Raspberry Pi exécutez la commande : `tailscale status`
+Pour tester la connexion au VPN, sur chaque Raspberry Pi exécutez la commande : `tailscale status`
 
 Vous devriez toujours voir les noms et adresses des machines. 
 
-Pour installer Tailscale sur une Raspberry Pi, il faut entrée les commandes suivantes : 
+Pour installer Tailscale sur une Raspberry Pi, il faut entrer les commandes suivantes : 
 
 - `curl -fsSL https://tailscale.com/install.sh | sh`
 
