@@ -1,4 +1,4 @@
-L'objectif de ce projet est de créer un portail permettant de voir les personnes se trouvant dans les différentes universités de l'UQAC.
+L'objectif de ce projet est de créer un portail permettant de voir les personnes se trouvant dans les différents campus de l'UQAC.
 
 # Étape 1 : Préparation et récupération des outils
 
@@ -9,8 +9,6 @@ L'objectif de ce projet est de créer un portail permettant de voir les personne
 - Caméra compatible Raspberry Pi (comme le module RPi Camera).
 
 - Connexion Internet pour chaque Raspberry Pi.
-
-- Un ordinateur ou un téléphone pour accéder à Tailscale.
 
 ## Ressources utiles :
 
@@ -25,9 +23,9 @@ Tailscale est un VPN qui simplifie et sécurise les connexions entre appareils. 
 
 ## Installation et connexion :
 
-- Rendez-vous sur le site officiel de Tailscale : https://tailscale.com/.
+ - Si vous souhaiter installez Tailscale sur votre ordinateur ou votre smartphone vous pouvez également suivre les instructions suivantes.
 
-- Installez Tailscale sur l'appareil de votre choix (ordinateur ou smartphone). 
+- Rendez-vous sur le site officiel de Tailscale : https://tailscale.com/.
 
 - Connectez-vous à Tailscale avec le compte Google.
 
@@ -54,7 +52,7 @@ Voici quelques commandes pratiques pour gérer et diagnostiquer votre réseau Ta
 
 - `tailscale down` : Désactive temporairement Tailscale.
 
-- tailscale ip` : Affiche l'adresse IP Tailscale de l'appareil.
+- `tailscale ip` : Affiche l'adresse IP Tailscale de l'appareil.
 
 - `tailscale ping <hostname> `: Teste la connectivité avec un autre appareil du réseau Tailscale.
 
@@ -69,19 +67,17 @@ https://fleetstack.io/blog/install-tailscale-raspberry-pi
 Si vous rencontrez des problèmes avec la connexion SSH vous pouvez également suivre ce tutoriel : 
 https://tailscale.com/learn/how-to-ssh-into-a-raspberry-pi
 
-
 # Étape 3 : Test de la Raspberry Pi 5
 
-Installez les drivers de la caméra en suivant les instructions sur cette page : https://www.waveshare.com/wiki/RPi_Camera_(M).
+Vous trouverez sur le lien suivant, toute les informations concernant la caméra de la raspberry Pi: https://www.waveshare.com/wiki/RPi_Camera_(M).
 
 Pour vérifier que la Raspberry Pi et la caméra fonctionnent correctement, exécutez cette commande : 
 
 `sudo libcamera-hello -t 0` 
 
-
 # Étape 4 : Configuration du flux vidéo
 
-1. Configuration de la Raspberry Pi serveur :
+### 1. Configuration de la Raspberry Pi serveur :
 
 Exécutez cette commande sur la Raspberry Pi qui servira de serveur :
 
@@ -91,8 +87,7 @@ Exécutez cette commande sur la Raspberry Pi qui servira de serveur :
 
 -Cette commande initialise le serveur de streaming vidéo.
 
-
-2. Configuration de la Raspberry Pi récepteur :
+### 2. Configuration de la Raspberry Pi récepteur :
 
 Exécutez cette commande sur la Raspberry Pi récepteur :
 
@@ -102,6 +97,11 @@ Exécutez cette commande sur la Raspberry Pi récepteur :
 
 - Utilisez le même numéro de port que celui configuré pour le serveur.
 
+
+### 3. Problèmes potentiels : 
+- Sur la Raspberry Pi serveur, si le flux ne s'affiche pas, il faut d'abord vérifié que la raspberry Pi client à bien lancer le visionnage. (Le serveur attend que le client regarde avant de lancé le flux vidéo)
+
+- Si le flux vidéo ne s'affiche pas immédiatement sur la raspberry Pi client, patientez quelques secondes pour permettre au flux de se stabiliser.
 
 ### Explications sur ffplay :
 
@@ -119,6 +119,3 @@ Il est conçu pour lire des fichiers et des flux audio ou vidéo en utilisant le
 
 Pour plus de détails, consultez la documentation officielle : [Documentation FFmpeg - ffplay](https://ffmpeg.org/ffplay.html).
 
-
-3. Problèmes potentiels : 
-- Si le flux vidéo ne s'affiche pas immédiatement, patientez quelques secondes pour permettre au flux de se stabiliser.
