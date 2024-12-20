@@ -8,7 +8,7 @@ L'objectif de ce projet est de créer un portail permettant de voir les personne
 
 - Caméra compatible Raspberry Pi (comme le module RPi Camera).
 
-- Connexion Internet pour chaque Raspberry Pi.
+- Une connexion Internet pour chaque Raspberry Pi.
 
 ## Ressources utiles :
 
@@ -46,7 +46,7 @@ Pour installer Tailscale sur une Raspberry Pi, il faut entrer les commandes suiv
 
 ### Autre commande utile de Tailscale :
 
-Voici quelques commandes pratiques pour gérer et diagnostiquer votre réseau Tailscale :
+Voici quelques commandes pratiques pour gérer et tester votre réseau Tailscale :
 
 - `tailscale up` : Active Tailscale sur l'appareil.
 
@@ -99,9 +99,9 @@ Exécutez cette commande sur la Raspberry Pi récepteur :
 
 
 ### 3. Problèmes potentiels : 
-- Sur la Raspberry Pi serveur, si le flux ne s'affiche pas, il faut d'abord vérifié que la raspberry Pi client à bien lancer le visionnage. (Le serveur attend que le client regarde avant de lancé le flux vidéo)
+- Sur la Raspberry Pi serveur, si le flux ne s'affiche pas, il faut d'abord vérifier que la Raspberry Pi qui sert de client a bien lancé le visionnage. (Le serveur attend que le client regarde avant de lancer le flux vidéo)
 
-- Si le flux vidéo ne s'affiche pas immédiatement sur la raspberry Pi client, patientez quelques secondes pour permettre au flux de se stabiliser.
+- Si le flux vidéo ne s'affiche pas immédiatement sur la Raspberry Pi client, patientez quelques secondes pour permettre au flux de se stabiliser.
 
 ### Explications sur ffplay :
 
