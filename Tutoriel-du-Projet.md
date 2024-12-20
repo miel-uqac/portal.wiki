@@ -54,7 +54,7 @@ Voici quelques commandes pratiques pour gérer et tester votre réseau Tailscale
 
 - `tailscale ip` : Affiche l'adresse IP Tailscale de l'appareil.
 
-- `tailscale ping <hostname> `: Teste la connectivité avec un autre appareil du réseau Tailscale.
+- `tailscale ping <hostname>` : Teste la connectivité avec un autre appareil du réseau Tailscale.
 
 - `tailscale status` : Affiche l'état et la liste des appareils connectés au réseau Tailscale.
 
