@@ -12,8 +12,7 @@ L'objectif de ce projet est de créer un portail permettant de voir les personne
 
 ## Ressources utiles :
 
-- Un compte Google est nécessaire pour se connecter à Tailscale. Les détails de ce compte peuvent être trouvés dans la section "Ressources" du Wiki et le mot de passe sera fourni par Mr. Brun.
-
+- Un compte Google est nécessaire pour se connecter à Tailscale.
 
 # Étape 2 : Mise en marche de Tailscale
 
