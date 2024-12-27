@@ -19,7 +19,8 @@ L'objectif de ce projet est de créer un portail permettant de voir les personne
 
 ## Qu'est-ce que Tailscale ?
 
-Tailscale est un VPN qui simplifie et sécurise les connexions entre appareils. Il permet également de configurer facilement des connexions SSH pour gérer les Raspberry Pi à distance.
+Tailscale est un VPN morderne qui facilite la création de connexions sécurisées entre vos appareils, où qu’ils se trouvent. Conçu pour simplifier la gestion des réseaux privés en ligne, il permet aux appareils de communiquer directement entre eux. De plus, Tailscale offre une configuration simplifiée des connexions SSH, idéale pour administrer à distance des Raspberry Pi.
+
 
 ## Installation et connexion :
 
