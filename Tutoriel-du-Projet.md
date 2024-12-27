@@ -79,7 +79,7 @@ Pour vérifier que la Raspberry Pi et la caméra fonctionnent correctement, exé
 
 ### 1. Configuration de la Raspberry Pi serveur :
 
-On utilise le protocole TCP pour un streaming fiable et sécurisé
+On utilise le protocole TCP pour un streaming fiable et sécurisé.
 
 Exécutez cette commande sur la Raspberry Pi qui servira de serveur :
 
