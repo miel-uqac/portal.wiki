@@ -182,18 +182,18 @@
 
 - Pipeline IA &rarr; TouchDesigner fonctionnel
 
-## Semaine 12 - IA créative  (06/04 &rarr; 12/04)
+## Semaine 12 - IA générative (06/04 &rarr; 12/04)
 
 ### Objectifs : 
 
-- Ajouter une dimension artistique
+- Retranscrire/Traduire et/ou modifier du texte
 
 ### Tâches : 
 
-- Créer des effets IA : ombres, effets génératifs, ...
+- Afficher du texte écrit par l'utilisateur d'un site A au site B en passant par le modèle d'IA
 - Tester plusieurs types visuels
 - Choisir la/les version(s) finale(s)
-- Documenter les effets
+- Documenter les tests
 
 ### Livrables : 
 
