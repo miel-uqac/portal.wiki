@@ -2,8 +2,8 @@
 
 ## 1. Contexte du projet
 
-Dans le cadre du cours 8INF309, ce projet vise à concevoir un portail virtuel architectural reliant le site de l'UQAC à Chicoutimi et l'école du NAD à Montréal.  
-L'objectif est de créer une installation permettant une interaction en temps réel entre les deux lieux, combinant vidéo, son, intelligence artificielle et effets physiques.  
+Dans le cadre du cours 8INF309, ce projet vise à concevoir un **portail virtuel architectural** reliant le site de l'UQAC à Chicoutimi et l'école du NAD à Montréal.  
+L'objectif est de créer une installation permettant une **interaction en temps réel entre les deux lieux**, combinant vidéo, son, intelligence artificielle et effets physiques.  
 Le projet est réalisé de manière autonome en collaboration avec l'école du NAD sur une période de 14 semaines et est suivi par l'enseignant Damien Brun.
 
 ## 2. Objectif général du projet
@@ -12,7 +12,7 @@ L'objectif principal du projet est de concevoir, réaliser et documenter un prot
 
 ## 3. Hypothèses de départ
 
-- Les deux sites disposent d'un espace physique adapté à l'installation du portail
+- Les deux sites disposent d'un **espace physique** adapté à l'installation du portail
 - Le matériel audiovisuel requis (webcams, écrans, etc.) est disponible ou accessible
 - Le réseau institutionnel permet l'utilisation d'un protocole de transmission vidéo adapté
 - TouchDesigner est compatible avec les systèmes utilisés et les besoins du projet
@@ -20,14 +20,14 @@ L'objectif principal du projet est de concevoir, réaliser et documenter un prot
 
 ## 4. Objectifs spécifiques
 
-- Comprendre les bases de TouchDesigner et construire un pipeline vidéo fonctionnel
-- Tester et sélectionner un protocole de transmission vidéo adapté entre deux sites
-- Concevoir un portail immersif incluant une communication bidirectionnelle
+- Comprendre les **bases de TouchDesigner** et construire un pipeline vidéo fonctionnel
+- Tester et sélectionner un **protocole de transmission vidéo adapté** entre deux sites
+- Concevoir un portail immersif incluant une **communication bidirectionnelle**
 - Mettre en place un modèle d'IA capable d'analyser des silhouettes, poses ou mouvements
-- Exploiter les données IA pour générer des effets artistiques ou interactifs
-- Implémenter une IA intermédiaire capable de transcrire et/ou traduire la parole entre deux sites
-- Fusionner IA et TouchDesigner dans un pipeline cohérent et performant
-- Document l'ensemble de la démarche, des choix techniques et des résultats
+- Exploiter les données IA pour **générer des effets artistiques et/ou interactifs**
+- Implémenter une IA intermédiaire capable de **transcrire et/ou traduire la parole entre deux sites**
+- **Fusionner IA et TouchDesigner** dans un pipeline cohérent et performant
+- Documenter l'ensemble de la démarche, des choix techniques et des résultats
 
 ## 5. Fonctionnalités obligatoires
 
@@ -43,13 +43,13 @@ Le prototype final doit obligatoirement inclure les fonctionnalités suivantes :
 
 - Pipeline IA + TouchDesigner intégré et fonctionnel
 - Extraction de données utiles pour l'interaction
-- Analyse IA en temps réel (silhouettes, poses, mouvements) -> Reconnaissance de mouvements ?
+- Transcription/Traduction automatique (extrait son d'un site à l'aide d'un micro, convertit en texte, affiche sur l'autre site)
 
 ## 6. Fonctionnalités optionnelles (si le temps le permet)
 
 - Effets physiques : lumières, ambiance, brouillard, ...
 - Effets artistiques générés par l'IA
-- Transcription/Traduction automatique (extrait son d'un site à l'aide d'un micro, convertit en texte, affiche sur l'autre site)
+- Analyse IA en temps réel (silhouettes, poses, mouvements) -> Reconnaissance de mouvements ?
 - Mini-jeux interactifs entre les 2 sites 
 
 ## 7. Utilisateurs visés
@@ -64,11 +64,11 @@ Aucune connaissance technique n'est requise pour utiliser le portail.
 ## 8. Contraintes du projet
 
 Le projet doit respecter les contraintes suivantes : 
-- Utilisation obligatoire de TouchDesigner
+- Utilisation obligatoire de **TouchDesigner**
 - IA légère compatible avec un traitement en temps réel
 - Latence raisonnable
 - Matériel audiovisuel accessible et compatible
-- Documentation complète exigée
+- **Documentation** complète exigée
 
 ## 9. Sécurité et précautions
 
@@ -87,11 +87,11 @@ Les éléments suivants ne font pas partie du périmètre du projet :
 ## 11. Critères de réussite
 
 Le projet sera considéré comme réussi si : 
-- Le portail permet une communication bidirectionnelle fluide et immersive
+- Le portail permet une **communication bidirectionnelle** fluide et immersive
 - L'affichage vidéo est stable est cohérent entre les 2 sites
-- L'IA fonctionne en temps réel
+- L'**IA** fonctionne en temps réel
 - L'expérience utilisateur est intuitive, engageante et cohérente
-- La documentation est complète, claire et structurée
+- La **documentation est complète, claire et structurée**
 - Le calendrier et les objectifs ont été respectés ou ajustés de manière justifiée
 
 ## 12. Livrables attendus
