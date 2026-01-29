@@ -47,7 +47,7 @@ Le prototype final doit obligatoirement inclure les fonctionnalités suivantes :
 
 ## 6. Fonctionnalités optionnelles (si le temps le permet)
 
-- Effets physiques : lumières, ambiance, brouillard, ...
+- Effets physiques : lumières, ambiance, brouillard, etc.
 - Effets artistiques générés par l'IA
 - Analyse IA en temps réel (silhouettes, poses, mouvements) -> Reconnaissance de mouvements ?
 - Mini-jeux interactifs entre les 2 sites 
