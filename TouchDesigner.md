@@ -10,12 +10,12 @@
 <img width="479" height="71" alt="image" src="https://github.com/user-attachments/assets/13af5f1b-0b31-4f07-bcc8-2edff5c5fda0" />  
 
 - COMP = Components &rarr; création réseaux modulaires et extensibles
-- TOP = Texture Operators 
-- CHOP = Channel Operators 
-- SOP = Surface Operators
-- POP = Point Operators *&rarr; depuis 2025*
+- TOP = Texture Operators &rarr; gestion images/vidéos
+- CHOP = Channel Operators &rarr; gestion signaux
+- SOP = Surface Operators &rarr; gestion des scènes 3D
+- POP = Point Operators (*&rarr; depuis 2025*)
 - MAT = Materials
-- DAT = Data Operators
+- DAT = Data Operators &rarr; script & python
 
 ### Couleurs 
 <img width="782" height="529" alt="image" src="https://github.com/user-attachments/assets/ac5978e0-1a8f-470d-a762-50f54b4a0147" />
