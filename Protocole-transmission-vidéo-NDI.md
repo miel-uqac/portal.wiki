@@ -13,7 +13,7 @@ La solution consiste donc à créer un réseau local virtuel entre les machines 
 Sur les **deux ordinateurs**:
 1. Télécharger Tailscale : https://tailscale.com/download
 2. Installer l'application
-3. Se connecter avec un compte (Google / Microsoft / GitHub)
+3. Se connecter avec un même compte (Google / Microsoft / GitHub)
 
 Une fois connecté, les 2 machines apparaissent dans la liste des appareils Tailscale.
 
