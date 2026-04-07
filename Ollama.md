@@ -31,6 +31,10 @@ Un menu interactif s'affichera dans le terminal.
 
 Pour lancer un modèle spécifique : `ollama run <nom_modele>`  
 
+### Installer un modèle
+
+Pour installer un modèle spécifique : `ollama pull <nom_modele>`
+
 ### Vérifier que le service fonctionne
 
 Ouvrez votre navigateur et entrez l'adresse suivante : `http://localhost:11434`  
