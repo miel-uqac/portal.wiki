@@ -31,9 +31,14 @@ Un menu interactif s'affichera dans le terminal.
 
 Pour lancer un modèle spécifique : `ollama run <nom_modele>`  
 
-### Installer un modèle
+### Installer un modèle`
 
-Pour installer un modèle spécifique : `ollama pull <nom_modele>`
+Pour installer un modèle spécifique : `ollama pull <nom_modele>`  
+
+### Faire tourner Ollama sur un ordinateur externe
+
+Par défaut, Ollama n'écoute les requêtes seulement que si elles sont locales (qu'elles proviennent du même ordinateur).  
+Donc, si on souhaite faire tourner les modèles sur un autre ordinateur, il faut qu'on indique à Ollama qu'il doit écouter les requêtes des autres ordinateurs avec la commande suivante (dans un terminal Powershell) : `env:OLLAMA_HOST="<ip_ordinateur>"; ollama serve`
 
 ### Vérifier que le service fonctionne
 
