@@ -38,7 +38,7 @@ Pour installer un modèle spécifique : `ollama pull <nom_modele>`
 ### Faire tourner Ollama sur un ordinateur externe
 
 Par défaut, Ollama n'écoute les requêtes seulement que si elles sont locales (qu'elles proviennent du même ordinateur).  
-Donc, si on souhaite faire tourner les modèles sur un autre ordinateur, il faut qu'on indique à Ollama qu'il doit écouter les requêtes des autres ordinateurs avec la commande suivante (dans un terminal Powershell) : `env:OLLAMA_HOST="<ip_ordinateur>"; ollama serve`
+Donc, si on souhaite faire tourner les modèles sur un autre ordinateur, il faut qu'on indique à Ollama qu'il doit écouter les requêtes des autres ordinateurs avec la commande suivante (dans un terminal Powershell) : `$env:OLLAMA_HOST="<ip_ordinateur>"; ollama serve`
 
 ### Vérifier que le service fonctionne
 
