@@ -6,14 +6,6 @@ Il est également possible `d'utiliser des modèles hébergés dans le cloud` en
 
 ## Installation
 
-Il existe différentes manières d'installer Ollama : 
-
-### Powershell (Windows)
-
-Exécutez la commande suivante dans un terminal PowerShell : 
-
-`irm https://ollama.com/install.ps1 | iex`
-
 ### Site officiel
 
 Vous pouvez également télécharger l'installeur directement depuis [la page officielle](https://ollama.com/download).
@@ -24,7 +16,7 @@ Pour une prise en main rapide, consultez [la documentation officielle](https://d
 
 ### Lancer Ollama
 
-Pour démarer Ollama, utilisez simplement la commande : `ollama`.  
+Pour démarrer Ollama, utilisez simplement la commande : `ollama`.  
 Un menu interactif s'affichera dans le terminal.
 
 ### Exécuter un modèle
@@ -38,11 +30,17 @@ Pour installer un modèle spécifique : `ollama pull <nom_modele>`
 ### Faire tourner Ollama sur un ordinateur externe
 
 Par défaut, Ollama n'écoute les requêtes seulement que si elles sont locales (qu'elles proviennent du même ordinateur).  
-Donc, si on souhaite faire tourner les modèles sur un autre ordinateur, il faut qu'on indique à Ollama qu'il doit écouter les requêtes des autres ordinateurs avec la commande suivante (dans un terminal Powershell) : `$env:OLLAMA_HOST="<ip_ordinateur>"; ollama serve`
+Donc, si on souhaite faire tourner les modèles sur un autre ordinateur, il faut qu'on indique à Ollama qu'il doit écouter les requêtes des autres ordinateurs avec la commande suivante (dans un terminal Powershell) :  
+```
+$env:OLLAMA_HOST="<ip_ordinateur>"; ollama serve
+```
 
 ### Vérifier que le service fonctionne
 
-Ouvrez votre navigateur et entrez l'adresse suivante : `http://localhost:11434`  
+Ouvrez votre navigateur et entrez l'adresse suivante :  
+```
+http://localhost:11434
+```  
 Si Ollama fonctionne correctement, le message suivant s'affichera : `Ollama is running`
 
 ### Utilisation de l'API
