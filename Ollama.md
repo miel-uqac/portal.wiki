@@ -16,14 +16,14 @@ Pour une prise en main rapide, consultez [la documentation officielle](https://d
 
 ### Lancer Ollama
 
-Pour démarrer Ollama, utilisez simplement la commande : `ollama`.  
+Pour démarrer Ollama, utilisez simplement la commande : `ollama`
 Un menu interactif s'affichera dans le terminal.
 
 ### Exécuter un modèle
 
 Pour lancer un modèle spécifique : `ollama run <nom_modele>`  
 
-### Installer un modèle`
+### Installer un modèle
 
 Pour installer un modèle spécifique : `ollama pull <nom_modele>`  
 
