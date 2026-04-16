@@ -1,5 +1,4 @@
-
-# TouchDesigner tutos
+# Documentation officiel
 
 &rarr; Pour s'assurer d'avoir les prérequis : https://learn.derivative.ca/learning-resources/learning-tips/  
 &rarr; Apprendre les fondamentaux de TouchDesigner : https://learn.derivative.ca/courses/100-fundamentals/
