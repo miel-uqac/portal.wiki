@@ -35,6 +35,9 @@ Donc, si on souhaite faire tourner les modèles sur un autre ordinateur, il faut
 $env:OLLAMA_HOST="<ip_ordinateur>"; ollama serve
 ```
 
+<img width="1142" height="596" alt="image" src="https://github.com/user-attachments/assets/f9a62398-bc38-45ef-9e7d-96050ec394a9" />
+
+
 ### Vérifier que le service fonctionne
 
 Ouvrez votre navigateur et entrez l'adresse suivante :  
