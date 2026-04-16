@@ -1,4 +1,4 @@
-# Ollama
+# Qu'est-ce qu'Ollama ?
 
 Ollama est un outil permettant `d'exécuter des modèles de langage (LLM) directement en local sur votre machine`, sans dépendre d'un service cloud. Il simplifie le téléchargement, la gestion et l'utilisation de modèles comme Llama ou Mistral.
 
