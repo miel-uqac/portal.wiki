@@ -47,5 +47,8 @@ http://localhost:11434
 Si Ollama fonctionne correctement, le message suivant s'affichera : `Ollama is running`
 
 ### Utilisation de l'API
-Ollama met en place une API accessible à l'adresse suivante : `http://localhost:11434/api/generate`  
+Ollama met en place une API accessible à l'adresse suivante : 
+```
+http://localhost:11434/api/generate
+```  
 Cette API permet d'envoyer des requêtes pour générer du texte à partir des modèles installés.
