@@ -1,5 +1,3 @@
-# Cahier des charges
-
 ## 1. Contexte du projet
 
 Dans le cadre du cours 8INF309, ce projet vise à concevoir un **portail virtuel architectural** reliant le site de l'UQAC à Chicoutimi et l'école du NAD à Montréal.  
