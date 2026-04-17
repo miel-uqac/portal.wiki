@@ -1,6 +1,6 @@
 # Welcome to the portal wiki!
 
-- [[Protocole transmission NDI | Tailscale/NDI]]
+- [[Tailscale/NDI | Protocole transmission NDI ]]
 - [Mise en place flux réception/émission dans TouchDesigner](https://github.com/miel-uqac/portal/wiki/Mise-en-place-flux-r%C3%A9ception-%C3%A9mission-NDI-dans-TouchDesigner)
 - [Ollama](https://github.com/miel-uqac/portal/wiki/Ollama)
 - [TouchDesigner tutos](https://github.com/miel-uqac/portal/wiki/TouchDesigner)
