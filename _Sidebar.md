@@ -9,7 +9,6 @@
 ## Projet
 
 * [[Cahier des charges]]
-* [[Plan détaillé]]
-
-
-###
+* [[Plan détaillé]]  
+  
+  
