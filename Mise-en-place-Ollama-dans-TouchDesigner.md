@@ -10,11 +10,11 @@ Pour savoir comment installer Ollama : [[Wiki | Ollama]]
 <img width="1125" height="634" alt="image" src="https://github.com/user-attachments/assets/aea98787-b8de-44f3-9ad3-2f8f2401fd3b" />
 
 Le flux de données suit ce cheminement : 
-1. Entrée (Input) : On récupère le texte entrer par l'utilisateur.
-2. Déclenchement : Un ``DAT Execute`` surveille les changements du texte et déclenche une requête lorsque le texte est modifié.
-3. Requête API : Le ``Web Client DAT`` envoie une requête POST au serveur Ollama via le réseau local (ou Tailscale).
-4. Réception : Le script de callback extrait le texte de la réponse JSON d'Ollama.
-5. Sortie (Output) : Le texte final est envoyé vers les composants gérant l'interface.
+1. **Entrée (Input)** : On récupère le texte entrer par l'utilisateur.
+2. **Déclenchement** : Un ``DAT Execute`` surveille les changements du texte et déclenche une requête lorsque le texte est modifié.
+3. **Requête API** : Le ``Web Client DAT`` envoie une requête POST au serveur Ollama via le réseau local (ou Tailscale).
+4. **Réception** : Le script de callback extrait le texte de la réponse JSON d'Ollama.
+5. **Sortie (Output)** : Le texte final est envoyé vers les composants gérant l'interface.
 
 # Configuration du Web Client DAT
 
